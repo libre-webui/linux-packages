@@ -1,6 +1,6 @@
 # Maintainer: Libre WebUI <hello@librewebui.org>
 pkgname=libre-webui
-pkgver=0.46.2
+pkgver=0.47.0
 pkgrel=1
 pkgdesc="Privacy-first, self-hosted AI platform: chat with local models via Ollama or cloud providers, plus agents, automations, and knowledge"
 arch=('x86_64' 'aarch64')
@@ -16,7 +16,7 @@ source=("https://registry.npmjs.org/libre-webui/-/libre-webui-${pkgver}.tgz"
         'libre-webui.sysusers'
         'libre-webui.tmpfiles'
         'libre-webui.conf')
-sha256sums=('898aeec46c397162494aa70481aa28bbe75c40058815fef8e133fd461401b746'
+sha256sums=('7b3806d31df88fa61c8a42c7704aa9e6adefdb0e7c60d04e7d14bfa74b2abc01'
             'SKIP'
             'SKIP'
             'SKIP'
